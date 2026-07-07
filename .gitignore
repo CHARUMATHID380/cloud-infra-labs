@@ -1,0 +1,10 @@
+# Secrets / local config
+*.env
+.env.*
+*.pem
+*.key
+
+# OS/editor cruft
+.DS_Store
+Thumbs.db
+.vscode/
